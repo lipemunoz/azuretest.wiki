@@ -1,1 +1,1 @@
-Welcome to the azuretest wiki!
+Welcome to the azuretest wiki! Update 2
